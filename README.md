@@ -1,6 +1,6 @@
-# 🛒 Walmart Sales Data Analysis
+#  Walmart Sales Data Analysis
 
-## 📌 Project Overview
+##  Project Overview
 
 The project includes data understanding, data cleaning, feature engineering, visualisation, and business insights.
 Then in this project i performed Exploratory Data Analysis (EDA) on Walmart sales data using Python. The goal is to understand sales trends, identify top-performing stores, and analyse how different factors such as holidays, temperature, fuel price, CPI, and unemployment affect weekly sales.
@@ -9,7 +9,7 @@ The project includes data understanding, data cleaning, feature engineering, vis
 
 ---
 
-## 🎯 Objectives
+##  Objectives
 
 - Understand the structure of the dataset
 - Perform data quality checks
@@ -20,7 +20,7 @@ The project includes data understanding, data cleaning, feature engineering, vis
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - Python
 - NumPy
@@ -31,7 +31,7 @@ The project includes data understanding, data cleaning, feature engineering, vis
 
 ---
 
-## 📂 Dataset Information
+##  Dataset Information
 
 The dataset contains weekly sales records of Walmart stores.
 
@@ -48,7 +48,7 @@ Columns included:
 
 ---
 
-## 🧹 Data Understanding & Cleaning
+##  Data Understanding & Cleaning
 
 The following checks were performed:
 
@@ -65,7 +65,7 @@ No missing values or duplicate records were found in the dataset.
 
 ---
 
-## ⚙️ Feature Engineering
+##  Feature Engineering
 
 Created new features from the Date column:
 
@@ -76,7 +76,7 @@ These features were used to analyse yearly and monthly sales trends.
 
 ---
 
-## 📊 Exploratory Data Analysis (EDA)
+##  Exploratory Data Analysis (EDA)
 
 The following business questions were answered:
 
@@ -94,7 +94,7 @@ The following business questions were answered:
 
 ---
 
-## 📈 Visualisations Used
+##  Visualisations Used
 
 - Bar Charts
 - Scatter Plots
@@ -103,7 +103,7 @@ The following business questions were answered:
 
 ---
 
-## 💡 Key Business Insights
+##  Key Business Insights
 
 - Store 20 generated the highest total sales.
 - Store 33 generated the lowest total sales.
@@ -115,7 +115,7 @@ The following business questions were answered:
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 
 Walmart-Sales-Data-Analysis/
@@ -128,7 +128,7 @@ Walmart-Sales-Data-Analysis/
 
 ---
 
-## 🚀 Skills Demonstrated
+##  Skills Demonstrated
 
 - Data Understanding
 - Data Cleaning
@@ -145,6 +145,6 @@ Walmart-Sales-Data-Analysis/
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 Samir Tanweer
